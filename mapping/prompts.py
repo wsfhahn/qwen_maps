@@ -1,0 +1,1 @@
+user_prompt = """If this location is over land, say 'Land'. If this location is over water, say 'Water'. Do not say anything else. {coords}"""
